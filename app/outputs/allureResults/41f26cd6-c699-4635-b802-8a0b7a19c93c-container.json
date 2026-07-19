@@ -1,0 +1,1 @@
+{"uuid": "beabed3a-34fe-4400-a03b-ca2a17dbb957", "children": ["6787ef58-cb7a-4d7f-97f6-78e80ad76f38"], "befores": [{"name": "toutesNosOffresPage", "status": "passed", "start": 1784474102379, "stop": 1784474102380}], "afters": [{"name": "toutesNosOffresPage::0", "status": "passed", "start": 1784474102986, "stop": 1784474102986}], "start": 1784474102379, "stop": 1784474102986}

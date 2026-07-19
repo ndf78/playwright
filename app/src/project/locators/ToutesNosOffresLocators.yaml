@@ -1,0 +1,13 @@
+ToutesNosOffresPage:
+  renseignerBarreDeRecherche:
+    description: Remplir la barre de recherche
+    locators: xpath=//input[@id="searchField"]
+    text: boulanger
+  lancerRecherche:
+    description:  Lancer la recherche
+    locators: xpath=(//button/span[contains(text(), 'offres')])[1]
+  verifierResultatRecherche:
+    description:  Verifier que le résultat de la recherche est correct
+    locators: xpath=//h2[contains(text(), 'aucun résultat trouvé')]
+
+

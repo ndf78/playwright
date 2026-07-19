@@ -1,0 +1,14 @@
+base_url: "https://www.randstaddigital.fr/fr"
+browser: "chromium"
+channel: ""
+headless: true
+navigateurContexte:
+  timeout: 30000
+  slow_mo: 50
+  viewport:
+    width: 1920
+    height: 1080
+  screenshot: "only-on-failure"
+  video: "retain-on-failure"
+  trace: "retain-on-failure"
+  language: "fr-FR"

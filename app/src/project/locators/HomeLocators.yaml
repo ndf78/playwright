@@ -1,0 +1,8 @@
+HomePage:
+  validerCookies:
+    description: Accepter les cookies
+    locators: xpath=//button[@id="onetrust-accept-btn-handler"]
+  accederPageCarrieres:
+    description: Accéder à la page Carrières
+    locators: xpath=//a[@data-di-id="di-id-b199ed36-9bbb4792"]
+  

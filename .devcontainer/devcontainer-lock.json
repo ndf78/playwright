@@ -1,0 +1,9 @@
+{
+  "features": {
+    "ghcr.io/devcontainers-contrib/features/bash-command:1": {
+      "version": "1.0.1",
+      "resolved": "ghcr.io/devcontainers-extra/features/bash-command@sha256:796afaa016b6fa448a59d01bfe3db2cf857648829766096d23d4b57b0af2de1e",
+      "integrity": "sha256:796afaa016b6fa448a59d01bfe3db2cf857648829766096d23d4b57b0af2de1e"
+    }
+  }
+}

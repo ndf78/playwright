@@ -1,0 +1,5 @@
+CarrieresPage:
+  accederPageToutesNosOffres:
+    description: Accéder à la page Toutes Nos Offres
+    locators: xpath=//a[@data-di-id="di-id-3036373-7e71151e"]
+  
